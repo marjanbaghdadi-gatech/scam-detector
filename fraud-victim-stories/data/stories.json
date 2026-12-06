@@ -1,5 +1,17 @@
 [
   {
+    "id": "yt-48Lc3uIxiEw",
+    "title": "Fake Banker Stole Millions Through Romance Scam | King Con: The Life and Crimes of Hamish McLaren",
+    "source_url": "https://www.youtube.com/watch?v=48Lc3uIxiEw",
+    "thumbnail_url": "https://i.ytimg.com/vi/48Lc3uIxiEw/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDFxvm2oAQGZAU0Gaq7jDUWrU9u_Q",
+    "media_type": "video",
+    "source_platform": "youtube",
+    "fraud_category": "romance_scam",
+    "summary": "Hamish McLaren posed as a banker to steal millions through romance and investment scams.",
+    "confidence": "high",
+    "date_found": "2026-12-06"
+  },
+  {
     "id": "yt-GGrWRJfe9So",
     "title": "Calgary woman “devastated” after losing $800K in romance scam",
     "source_url": "https://www.youtube.com/watch?v=GGrWRJfe9So",
@@ -1184,18 +1196,6 @@
     "source_platform": "youtube",
     "fraud_category": "romance_scam",
     "summary": "The content explores the insights of a romance scam investigation.",
-    "confidence": "high",
-    "date_found": "2026-09-20"
-  },
-  {
-    "id": "yt-lJBzwRcSdGo",
-    "title": "She scammed MULTIPLE Boyfriends by faking Terminal Cancer and a Miscarriage | Love Cheats",
-    "source_url": "https://www.youtube.com/watch?v=lJBzwRcSdGo",
-    "thumbnail_url": "https://i.ytimg.com/vi/lJBzwRcSdGo/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAXdRjEOLLtt48L4boWOp3SyAZSTw",
-    "media_type": "video",
-    "source_platform": "youtube",
-    "fraud_category": "romance_scam",
-    "summary": "A woman scammed multiple boyfriends by pretending to have terminal cancer and a miscarriage.",
     "confidence": "high",
     "date_found": "2026-09-20"
   }
